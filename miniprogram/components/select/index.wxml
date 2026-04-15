@@ -1,0 +1,13 @@
+<!--components/select/index.wxml-->
+<!-- Select.wxml -->
+
+<view class="container">
+    <button class="trigger" catchtap="toggleDropdown">{{selectedValue}}</button>
+    <view class="dropdown" hidden="{{!dropdownVisible}}">
+        <scroll-view scroll-y="{{true}}" class="dropdown-content">
+            <view class="option" wx:for="{{options}}" wx:key="index" catchtap="selectOption" data-index="{{index}}">
+                {{item}}
+            </view>
+        </scroll-view>
+    </view>
+</view>

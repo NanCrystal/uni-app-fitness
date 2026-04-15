@@ -1,0 +1,57 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/weight/weight",
+    "components/form-item/form-item"
+  ],
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#286BFF",
+    "backgroundColor": "#27292D",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "增肌",
+        "iconPath": "/assets/index.png",
+        "selectedIconPath": "/assets/index_select.png"
+      },
+      {
+        "pagePath": "pages/weight/weight",
+        "text": "减脂",
+        "iconPath": "/assets/run.png",
+        "selectedIconPath": "/assets/run_select.png"
+      }
+    ]
+  },
+  "window": {
+    "navigationBarTextStyle": "black",
+    "backgroundTextStyle": "light",
+    "navigationBarTitleText": "Weixin",
+    "navigationBarBackgroundColor": "#282B30",
+    "backgroundColor": "#191A1B",
+    "backgroundColorContent": "#191A1B",
+    "backgroundColorTop": "#191A1B",
+    "backgroundColorBottom": "#191A1B",
+    "enablePullDownRefresh": true,
+    "pageOrientation": "portrait"
+  },
+  "style": "v2",
+  "renderer": "skyline",
+  "rendererOptions": {
+    "skyline": {
+      "defaultDisplayBlock": true,
+      "defaultContentBox": true,
+      "tagNameStyleIsolation": "legacy",
+      "disableABTest": true,
+      "sdkVersionBegin": "3.0.0",
+      "sdkVersionEnd": "15.255.255"
+    }
+  },
+  "componentFramework": "glass-easel",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents",
+  "useExtendedLib": {
+    "weui": true
+  }
+}

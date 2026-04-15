@@ -1,0 +1,20 @@
+<!--components/item-label/index.wxml-->
+<view class="item-label-container">
+    <view class="item-label-main" style="font-size: {{size}}rpx;opacity:{{opacity?opacity:1}}">
+        <view class="item-label-main-left">
+            <slot name="number"></slot>
+            <block>
+                <image class="item-label-icon" style="padding-left:{{paddingLeft}}rpx;flex-shrink:0;" wx:if="{{url}}" src="{{url}}" mode="aspectFill" />
+                <view wx:if="{{label}}" class="item-label-label">{{label}}{{"："}}</view>
+                <slot wx:else name="label"></slot>
+            </block>
+            <view class="item-label-value">
+                <slot name="before" ></slot>
+                <view  class="value-style">{{value}}</view>
+                <slot name="after"></slot>
+            </view>
+        </view>
+        <slot name="position"></slot>
+    </view>
+
+</view>

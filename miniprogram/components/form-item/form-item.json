@@ -1,0 +1,7 @@
+{
+    "usingComponents": {
+        "item-label": "/components/item-label/index",
+        "select": "/components/select/index",
+        "van-button": "@vant/weapp/button/index"
+    }
+}

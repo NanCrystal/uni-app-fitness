@@ -1,0 +1,44 @@
+/* Select.wxss */
+.container {
+    position: relative;
+}
+
+.trigger {
+    width: 280rpx;
+    height: 64rpx;
+    border-radius: 32rpx;
+    background: #27292D;
+    border: 1px solid #434855;
+    color: #fff;
+    font-size: 32rpx;
+    line-height: 64rpx;
+    text-align: center;
+    pointer-events: auto;
+}
+
+.dropdown {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 200px;
+    max-height: 200px;
+    background-color: #fff;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+    animation-duration: 0.3s;
+    animation-timing-function: ease-in-out;
+}
+
+.dropdown-content {
+    padding: 10px;
+}
+
+.option {
+    padding: 8px;
+    font-size: 14px;
+    line-height: 1.5;
+    cursor: pointer;
+}
+
+.option:hover {
+    background-color: #f5f5f5;
+}

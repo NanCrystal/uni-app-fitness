@@ -1,0 +1,35 @@
+/* components/form-item/form-item.wxss */
+.form-page{
+    padding: 0  40rpx;
+}
+.input-container {
+    display: flex;
+    padding: 32rpx 4rpx;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 28rpx;
+    border-bottom: 1px solid #434855;
+}
+.input-label {
+    flex: 200rpx;
+    /* opacity: 0.65; */
+    color: #FFFFFF;
+    text-align: left;
+
+}
+.unload-placeholder {
+    color: #FFFFFF;
+}
+.unload-input {
+    flex: auto;
+    color: #FFFFFF;
+    /* text-align: right; */
+}
+.view-form{
+    margin-top: 40rpx;
+    border:1px solid #FFFFFF;
+    padding: 40rpx;
+}
+.after{
+    /* padding-left: 24rpx; */
+}

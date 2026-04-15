@@ -1,0 +1,6 @@
+<!--components/tab-select/index.wxml-->
+<view class="tab-select-container">
+    <view class="tab-select">
+        <view class="tab-select-item {{index === activedTab ? 'active' : ''}}" wx:for="{{list}}" wx:for-item="item" wx:key="index" data-index="{{index}}" bindtap="handleTabSelect">{{item.title}}</view>
+    </view>
+</view>

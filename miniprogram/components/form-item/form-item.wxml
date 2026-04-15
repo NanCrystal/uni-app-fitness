@@ -1,0 +1,48 @@
+<!--components/form-item/form-item.wxml-->
+<view class="form-page">
+    <view class="input-container">
+        <view class="input-label">年龄：</view>
+        <input class="unload-input"   value="{{formObj.age}}" name="input" bindinput="onInputAge" placeholder="请输入年龄" placeholder-class="unload-placeholder" />
+        
+
+      </view>
+    <view class="input-container">
+        <view class="input-label">体重：</view>
+        <input class="unload-input"   value="{{formObj.weight}}" name="input" bindinput="onInputWeight" placeholder="请输入体重" placeholder-class="unload-placeholder" />
+        
+
+      </view>
+    <view class="input-container">
+        <view class="input-label">身高：</view>
+        <input class="unload-input"   value="{{formObj.height}}" name="input" bindinput="onInputHeight" placeholder="请输入身高" placeholder-class="unload-placeholder" />
+        
+
+      </view>
+    <view class="input-container">
+        <view class="input-label">活动系数：</view>
+        <input class="unload-input"   value="{{formObj.age}}" name="input" bindinput="onInputAge" placeholder="请选择活动系数" placeholder-class="unload-placeholder" />
+        
+
+      </view>
+    <view class="input-container">
+        <view class="input-label">每日热量亏空：</view>
+        <input class="unload-input"   value="{{formObj.age}}" name="input" bindinput="onInputAge" placeholder="请选择每日热量亏空" placeholder-class="unload-placeholder" />
+        
+
+      </view>
+<view class="view-form">
+    <item-label  label="{{'基础代谢'}}" value="{{itemData.brm}}"  >
+        <view slot="after" class="after">Kcal</view>
+    </item-label>
+    <item-label  label="{{'每日消耗'}}" value="{{itemData.brm}}">  <view slot="after" class="after">Kcal</view></item-label>
+    <item-label  label="{{'每日摄入'}}" value="{{itemData.brm}}">  <view slot="after" class="after">Kcal</view></item-label>
+</view>
+<view class="view-form">
+    <item-label  label="{{'碳水化合物'}}" value="{{itemData.brm}}"  >
+        <view slot="after" class="after">Kcal</view>
+    </item-label>
+    <item-label  label="{{'蛋白质'}}" value="{{itemData.brm}}">  <view slot="after" class="after">Kcal</view></item-label>
+    <item-label  label="{{'脂肪'}}" value="{{itemData.brm}}">  <view slot="after" class="after">Kcal</view></item-label>
+</view>
+<van-button type="primary">按钮</van-button>
+</view>

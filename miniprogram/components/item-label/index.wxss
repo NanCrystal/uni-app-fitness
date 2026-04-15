@@ -1,0 +1,46 @@
+/* components/item-label/index.wxss */
+.item-label-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 16rpx;
+    width: 100%;
+}
+
+.item-label-main {
+    width: 100%;
+    display: flex;
+    font-size: 28rpx;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.item-label-main-left {
+    display: flex;
+    align-items: center;
+   
+    
+}
+
+.item-label-icon {
+    width: 48rpx;
+    height: 48rpx;
+    /* margin-right: 15rpx; */
+}
+
+.item-label-label {
+    flex-shrink: 0;
+    color: #FFFFFF;
+    font-size: 28rpx;
+
+}
+.value-style{
+    width: 120rpx;
+}
+.item-label-value {
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    
+}
+

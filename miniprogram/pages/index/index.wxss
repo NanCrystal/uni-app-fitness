@@ -1,0 +1,12 @@
+/**index.wxss**/
+.common-fixed-header {
+    width: 100%;
+    position: fixed;
+    top: 160rpx;
+    background: #191A1B;
+    z-index: 99;
+}
+.common-fixed-container{
+    margin-top: 300rpx;
+    
+}
