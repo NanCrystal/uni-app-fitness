@@ -1,13 +1,11 @@
-<!--index.wxml-->
-
-  <view class="index-page pages">
-<view class="common-fixed-header">
+<!-- index.wxml -->
+<view class="index-page pages">
+  <view class="common-fixed-header">
     <tab-select list="{{list}}" activedTab="{{activedTab}}" bind:onTab="handleTab"></tab-select>
-</view>
-
-<view class="common-fixed-container">
-<form-item></form-item>
-</view>
- 
-
   </view>
+  
+
+  <view class="common-fixed-container">
+    <form-item activedTab="{{activedTab}}"></form-item>
+  </view>
+</view>

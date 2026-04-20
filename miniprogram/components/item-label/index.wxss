@@ -35,6 +35,7 @@
 
 }
 .value-style{
+    color: #FFFFFF;
     width: 120rpx;
 }
 .item-label-value {

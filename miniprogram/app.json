@@ -2,6 +2,8 @@
   "pages": [
     "pages/index/index",
     "pages/weight/weight",
+    "pages/food/food",
+    "pages/sport/sport",
     "components/form-item/form-item"
   ],
   "tabBar": {
@@ -12,13 +14,25 @@
     "list": [
       {
         "pagePath": "pages/index/index",
-        "text": "增肌",
+        "text": "体成分",
         "iconPath": "/assets/index.png",
         "selectedIconPath": "/assets/index_select.png"
       },
       {
+        "pagePath": "pages/food/food",
+        "text": "饮食",
+        "iconPath": "/assets/run.png",
+        "selectedIconPath": "/assets/run_select.png"
+      },
+      {
+        "pagePath": "pages/sport/sport",
+        "text": "运动",
+        "iconPath": "/assets/run.png",
+        "selectedIconPath": "/assets/run_select.png"
+      },
+      {
         "pagePath": "pages/weight/weight",
-        "text": "减脂",
+        "text": "计划",
         "iconPath": "/assets/run.png",
         "selectedIconPath": "/assets/run_select.png"
       }

@@ -1,12 +1,28 @@
 /**index.wxss**/
+.index-page {
+  width: 100%;
+  height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  padding-top: 160rpx; /* 保留你原本 top: 160rpx 的空隙（通常用于避开自定义导航栏） */
+  overflow: hidden; /* 禁止整个页面整体滚动，只允许中间区域滚动 */
+}
+
 .common-fixed-header {
-    width: 100%;
-    position: fixed;
-    top: 160rpx;
-    background: #191A1B;
-    z-index: 99;
+  width: 100%;
+  flex-shrink: 0; /* 防止被挤压 */
+  background: #191A1B;
+  z-index: 99;
 }
-.common-fixed-container{
-    margin-top: 300rpx;
-    
+
+.common-fixed-container {
+  flex: 1; /* 自动撑满中间的所有剩余空间 */
+  width: 100%;
+  overflow-y: auto; /* 内容超出时内部滚动 */
+  -webkit-overflow-scrolling: touch; /* 开启 iOS 滚动回弹，体验更丝滑 */
 }
+
+
+
+

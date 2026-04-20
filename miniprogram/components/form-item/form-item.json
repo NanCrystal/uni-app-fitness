@@ -1,7 +1,8 @@
 {
-    "usingComponents": {
-        "item-label": "/components/item-label/index",
-        "select": "/components/select/index",
-        "van-button": "@vant/weapp/button/index"
-    }
+  "usingComponents": {
+    "item-label": "/components/item-label/index",
+    "select": "/components/select/index",
+    "van-action-sheet": "@vant/weapp/action-sheet/index",
+    "van-icon": "@vant/weapp/icon/index"
+  }
 }

@@ -1,48 +1,70 @@
-<!--components/form-item/form-item.wxml-->
+<!-- components/form-item/form-item.wxml -->
 <view class="form-page">
-    <view class="input-container">
-        <view class="input-label">年龄：</view>
-        <input class="unload-input"   value="{{formObj.age}}" name="input" bindinput="onInputAge" placeholder="请输入年龄" placeholder-class="unload-placeholder" />
-        
-
-      </view>
-    <view class="input-container">
-        <view class="input-label">体重：</view>
-        <input class="unload-input"   value="{{formObj.weight}}" name="input" bindinput="onInputWeight" placeholder="请输入体重" placeholder-class="unload-placeholder" />
-        
-
-      </view>
-    <view class="input-container">
-        <view class="input-label">身高：</view>
-        <input class="unload-input"   value="{{formObj.height}}" name="input" bindinput="onInputHeight" placeholder="请输入身高" placeholder-class="unload-placeholder" />
-        
-
-      </view>
-    <view class="input-container">
-        <view class="input-label">活动系数：</view>
-        <input class="unload-input"   value="{{formObj.age}}" name="input" bindinput="onInputAge" placeholder="请选择活动系数" placeholder-class="unload-placeholder" />
-        
-
-      </view>
-    <view class="input-container">
-        <view class="input-label">每日热量亏空：</view>
-        <input class="unload-input"   value="{{formObj.age}}" name="input" bindinput="onInputAge" placeholder="请选择每日热量亏空" placeholder-class="unload-placeholder" />
-        
-
-      </view>
-<view class="view-form">
-    <item-label  label="{{'基础代谢'}}" value="{{itemData.brm}}"  >
-        <view slot="after" class="after">Kcal</view>
+  <view class="input-container">
+    <view class="input-label">年龄：</view>
+    <input class="unload-input" value="{{formObj.age}}" name="input" bindinput="onInputAge" placeholder="请输入" placeholder-class="unload-placeholder" />
+    <view class="input-after"></view>
+  </view>
+  <view class="input-container" bindtap="onSelect">
+    <view class="input-label">性别：</view>
+    <!-- 输入框可以改成 readonly，仅做展示 -->
+    <input class="unload-input" disabled value="{{formObj.gender}}" placeholder="请选择" placeholder-class="unload-placeholder" />
+    <view class="input-after"></view>
+  </view>
+  <view class="input-container">
+    <view class="input-label">体重：</view>
+    <input class="unload-input" type="digit" value="{{formObj.weight}}" name="input" bindinput="onInputWeight" placeholder="请输入" placeholder-class="unload-placeholder" />
+    <view class="input-after">kg</view>
+  </view>
+  <view class="input-container">
+    <view class="input-label">身高：</view>
+    <input class="unload-input" type="digit" value="{{formObj.height}}" name="input" bindinput="onInputHeight" placeholder="请输入" placeholder-class="unload-placeholder" />
+    <view class="input-after">cm</view>
+  </view>
+  <view class="input-container" bindtap="onSelectActivity">
+    <view class="input-label">活动系数：</view>
+    <input class="unload-input" disabled value="{{formObj.activity}}" placeholder="请选择" placeholder-class="unload-placeholder" />
+    <!-- <view class="input-icon" catchtap="clickInfo">
+      <van-icon name="info-o" size="18px" color="#969799" />
+    </view> -->
+    <view class="input-after"></view>
+  </view>
+  <view class="input-container" wx:if="{{activedTab === 1}}">
+    <view class="input-label">热量亏空：</view>
+    <input class="unload-input" type="digit" value="{{formObj.cal
+    orieDeficit}}" name="input" bindinput="onInputCalorieDeficit" placeholder="请输入" placeholder-class="unload-placeholder" />
+    <view class="input-after">Kcal</view>
+  </view>
+  <view class="input-container" wx:else>
+    <view class="input-label">热量盈余：</view>
+    <input class="unload-input" type="digit" value="{{formObj.calorieSurplus}}" name="input" bindinput="onInputCalorieSurplus" placeholder="请输入" placeholder-class="unload-placeholder" />
+    <view class="input-after">Kcal</view>
+  </view>
+  <view class="view-form">
+    <item-label opacity="{{0.65}}" label="{{'基础代谢'}}" value="{{itemData.brm}}">
+      <view slot="after" class="after">Kcal</view>
     </item-label>
-    <item-label  label="{{'每日消耗'}}" value="{{itemData.brm}}">  <view slot="after" class="after">Kcal</view></item-label>
-    <item-label  label="{{'每日摄入'}}" value="{{itemData.brm}}">  <view slot="after" class="after">Kcal</view></item-label>
-</view>
-<view class="view-form">
-    <item-label  label="{{'碳水化合物'}}" value="{{itemData.brm}}"  >
-        <view slot="after" class="after">Kcal</view>
+    <item-label opacity="{{0.65}}" label="{{'每日消耗'}}" value="{{itemData.dailyExpend}}">
+      <view slot="after" class="after">Kcal</view>
     </item-label>
-    <item-label  label="{{'蛋白质'}}" value="{{itemData.brm}}">  <view slot="after" class="after">Kcal</view></item-label>
-    <item-label  label="{{'脂肪'}}" value="{{itemData.brm}}">  <view slot="after" class="after">Kcal</view></item-label>
-</view>
-<van-button type="primary">按钮</van-button>
+    <item-label opacity="{{0.65}}" label="{{'每日摄入'}}" value="{{itemData.dailyIntake}}">
+      <view slot="after" class="after">Kcal</view>
+    </item-label>
+  </view>
+  <view class="view-form">
+    <item-label opacity="{{0.65}}" label="{{'碳水化合物'}}" value="{{energy.carbohydrate}}">
+      <view slot="after" class="after">g</view>
+    </item-label>
+    <item-label opacity="{{0.65}}" label="{{'蛋白质'}}" value="{{energy.protein}}">
+      <view slot="after" class="after">g</view>
+    </item-label>
+    <item-label opacity="{{0.65}}" label="{{'脂肪'}}" value="{{energy.fat}}">
+      <view slot="after" class="after">g</view>
+    </item-label>
+  </view>
+  <view class="btn-container">
+    <view class="clear-action" bindtap="clearCurrentTab">一键清空</view>
+    <view class="submit-action">生成计划</view>
+  </view>
+  <van-action-sheet title="{{ sheetTitle }}" show="{{ isShowSelect }}" actions="{{ objectArray }}" safe-area-inset-bottom="{{ false }}" bind:select="onActionSelect" bind:cancel="onCancel" bind:close="onCancel" style="--popup-background-color: #27292D; --popup-round-border-radius: 32rpx; --action-sheet-item-background: #27292D; --action-sheet-item-text-color: #FFFFFF; --action-sheet-subname-color: rgba(255, 255, 255, 0.65); --action-sheet-cancel-text-color: #FFFFFF; --action-sheet-cancel-padding-color: #191A1B; --action-sheet-cancel-padding-top: 0; --action-sheet-close-icon-color: rgba(255, 255, 255, 0.45); --action-sheet-description-color: rgba(255, 255, 255, 0.65); --action-sheet-item-font-size: 32rpx; --action-sheet-subname-font-size: 24rpx; --action-sheet-subname-line-height: 36rpx; --action-sheet-header-font-size: 30rpx;" />
 </view>

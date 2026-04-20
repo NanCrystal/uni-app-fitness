@@ -1,0 +1,45 @@
+/* components/button/index.wxss */
+.submit-button-main {
+  font-size: 28rpx;
+  border-radius: 16rpx;
+  color: #ffffff;
+  background: #286BFF;
+  height: 80rpx;
+  line-height: 80rpx;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.submit-button-main.primary {
+  background: #286BFF;
+  border: none;
+  color: #ffffff;
+}
+
+.submit-button-main.default {
+  color: #999999;
+  border: 1px solid #999999;
+  background: transparent;
+}
+
+.submit-button-main.warning {
+  color: #ffffff;
+  border: none;
+  background: #676765;
+}
+
+.submit-button-main.warn {
+  color: #ffffff;
+  border: 1px solid #286BFF;
+  background: transparent;
+}
+
+.submit-button-main.error {
+  width: 480rpx;
+  color: #FF6060;
+  background: transparent;
+  border: 1px solid #FF6060;
+
+}

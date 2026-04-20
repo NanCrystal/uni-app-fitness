@@ -16,15 +16,16 @@ Component({
     activedTab: 0,
     list: [{
         active: 0,
-        title: '男'
+        title: '增肌'
       },
       {
         active: 1,
-        title: '女'
+        title: '减脂'
       },
     ],
   },
   methods: {
+    
     handleTab(val:any) {
      console.log('handleTab',val.detail);
         this.setData({

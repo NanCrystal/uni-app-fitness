@@ -1,0 +1,7 @@
+<!--components/submit-button/index.wxml-->
+<view class="submit-button-container">
+  <view class="submit-button-main {{type}} {{extClass}}" bindtap="click" style="margin-top: {{top}}rpx;">
+    <slot name="icon"></slot>
+    <view> {{title}}</view>
+  </view>
+</view>
